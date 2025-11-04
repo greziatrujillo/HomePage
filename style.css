@@ -1,0 +1,55 @@
+/*buttons for the hws */
+
+body {
+      background: linear-gradient(to top, #cfcfca,  rgb(221, 111, 129));
+      font-family: monospace;
+}
+
+
+.mainContent {
+    text-align: center;
+    margin: auto;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    width: 60%;
+    padding-top: 30px;
+    padding-bottom: 100px;
+}
+
+p {
+    text-align: center;
+    font-size: 18px;
+    padding: 30px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    margin-right: 100px;
+    margin-left: 100px;
+    background-color: rgba(195, 57, 237, 0.825);
+    border-radius: 25px;
+    color:rgb(9, 9, 9);
+}
+
+h1 {
+	text-align: center;
+	font-size: 40px;
+	color: white;
+	text-shadow: 2px 2px 4px #000000;
+	font-family: monospace;
+}
+
+.button-class {
+  background-color: #caa3ff;
+	border: none;
+	color: rgb(22, 21, 21);
+	padding: 20px 30px;
+	text-align: center;
+	text-decoration: none;
+	display: inline-block;
+	font-size: 16px;
+	margin: 4px 2px;
+	cursor: pointer;
+	border-radius: 4px;
+    font-family: monospace;
+    margin-bottom: 30px;;
+}
+
